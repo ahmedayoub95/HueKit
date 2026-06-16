@@ -7,3 +7,6 @@ Package.resolved
 .idea/
 *.swp
 .vscode/
+
+# Private maintainer notes
+NEXT-STEPS.md
